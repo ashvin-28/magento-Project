@@ -1,0 +1,29 @@
+<?php
+// echo 123;
+// die;
+
+/** @var $block \Custommodule\LabelGrid\Block\Product\Label */
+$_product = $block->getProduct();
+// echo "<pre>";
+// print_r($_product);
+// die;
+if ($_product):
+    $labels = $block->getLabelData($_product);
+    // echo "<pre>";
+    // print_r($labels);
+    // die;
+    if (!empty($labels)): ?>
+        <div class="product-labels-wrapper" style="margin-bottom: 5px;">
+            <?php foreach ($labels as $label): ?>
+                <?php
+                $pos = $label['position'] ?? 'top-left';
+                $style = "background-color: " . ($label['color'] ?? '#d11b1b') . "; color: #fff; padding: 2px 5px; font-size: 10px; margin-right: 2px; display: inline-block;";
+                ?>
+                <span class="custom-label <?= $block->escapeHtmlAttr($pos) ?>"
+                    style="<?= $block->escapeHtmlAttr($style) ?>">
+                    <?= $block->escapeHtml($label['name']) ?>
+                </span>
+            <?php endforeach; ?>
+        </div>
+    <?php endif; ?>
+<?php endif; ?>

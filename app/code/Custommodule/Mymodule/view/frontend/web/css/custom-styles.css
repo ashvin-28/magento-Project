@@ -1,0 +1,50 @@
+.text {
+    color: red;
+}
+.calculator-container {
+    font-family: Arial, sans-serif;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+.calculator-title {
+    text-align: center;
+    color: #1b1919;
+    margin-top: 0;
+}
+.sum-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.sum-item {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.add-button {
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+.add-button:hover {
+    background-color: #218838;
+}
+.result-box {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #e2e3e5;
+    border-left: 5px solid #28a745;
+    color: #383d41;
+    border-radius: 4px;
+}

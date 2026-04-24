@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<page layout="2columns-left" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+       <move element="product.info.review" destination="product.info.stock.sku" after="-"/>
+       <move element="page.main.title" destination="product.info.main" after="product.info.price"/>
+
+ <!-- <referenceBlock name="product.info.stock.sku" remove="true"/>     -->
+ <!-- <referenceBlock name="product.info.form.content" remove="true" /> -->
+ <!-- <referenceBlock name="html_calendar" remove="true" /> -->
+<move element="product.info.details" destination="product.info.main" after=
+    "product.info.price" />
+ <!-- Reference the product view container -->
+        <referenceContainer name="product.info.main">
+            <!-- Define the custom block as  -->
+            <block class="Magento\Framework\View\Element\Template" 
+                   name="custom.product.info" 
+                   as="custom_info"
+                   template="Magento_Cms::product/view/custom_info.phtml" 
+                   after="product.info.price"/>
+        </referenceContainer>   
+        <!-- paretnt child relationship use getchildHtml method  -->
+         <referenceContainer name="product.info.main">
+           <block class="Magento\Framework\View\Element\Template" name="parent.block" template="Magento_Cms::product/view/parent.phtml">
+    <block class="Magento\Framework\View\Element\Template" name="child.block" as="my_child" template="Magento_Cms::product/view/child.phtml"/>
+</block>
+        </referenceContainer>
+        
+ <referenceContainer name="content">
+            <!-- Add a new custom container inside 'content' -->
+            <container name="product.extra.info" htmlTag="div" htmlClass="product-extra-info" before="-">
+                <!-- Add a block inside the new container -->
+                <block class="Magento\Cms\Block\Block" name="custom_product_block">
+                    <arguments>
+                        <argument name="block_id" xsi:type="string">my_static_block</argument>
+
+                    </arguments>
+                
+                </block>
+            </container>	
+        </referenceContainer>
+        
+       
+            	
+     
+        
+
+    </body>
+</page>	

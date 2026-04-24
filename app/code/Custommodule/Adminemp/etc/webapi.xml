@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_WebApi:etc/webapi.xsd">
+    <route url="/V1/adminemp/employees/:entity_id" method="GET">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="getSingleList" />
+        <resources>
+            <resource ref="Custommodule_Adminemp::employeeApi" />
+        </resources>
+    </route>
+    <route url="/V1/adminemp/employees/" method="GET">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="getList"/>
+        <resources>
+            <!-- <resource ref="Custommodule_Adminemp::employeeApi"/> -->
+            <resource ref="anonymous"/>
+            <!-- <resource ref="self"/> -->
+        </resources>
+    </route>
+    <route url="/V1/adminemp/employees/search/" method="GET">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="getListSearchCriteria"/>
+        <resources>
+            <resource ref="anonymous"/>
+        </resources>
+    </route>
+    <route url="/V1/adminemp/employees/:entity_id" method="DELETE">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="deleteRecord" />
+        <resources>
+            <resource ref="Custommodule_Adminemp::employeeApi" />
+        </resources>
+    </route>
+    <route url="/V1/adminemp/employees/" method="POST">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="Save" />
+        <resources>
+            <resource ref="Custommodule_Adminemp::employeeApi" />
+        </resources>
+    </route>
+    <route url="/V1/adminemp/employees/:entity_id" method="PUT">
+        <service class="Custommodule\Adminemp\Api\EmployeeRepositoryInterface" method="Update" />
+        <resources>
+            <resource ref="Custommodule_Adminemp::employeeApi" />
+        </resources>
+    </route>
+    <!-- Custom endpoint for getting a list of products (searchCriteria) -->
+    <route url="/V1/custom-products-list" method="GET">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="getList"/>
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+</routes>

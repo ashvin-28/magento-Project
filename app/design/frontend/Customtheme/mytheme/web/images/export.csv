@@ -1,0 +1,215 @@
+ID,"Purchase Point","Purchase Date","Bill-to Name","Ship-to Name","Grand Total (Base)","Grand Total (Purchased)",Status,"Billing Address","Shipping Address","Shipping Information","Customer Email","Customer Group",Subtotal,"Shipping and Handling","Customer Name","Payment Method","Total Refunded","Allocated sources","Pickup Location Code","Braintree Transaction Source","Dispute State"
+000000001,"Main Website    Main Website Store        Default Store View","Feb 17, 2026 01:15:25 PM","Veronica Costello","Veronica Costello",36.3900,36.3900,Closed,"6146 Honey Bluff Parkway,Calder,Michigan,49628-7978","6146 Honey Bluff Parkway,Calder,Michigan,49628-7978","Flat Rate - Fixed",roni_cost2@example.com,General,29.0000,5.0000,"Veronica Costello","Check / Money order",36.3900,"Default Source",,,
+000000002,"Main Website    Main Website Store        Default Store View","Feb 17, 2026 01:15:25 PM","Veronica Costello","Veronica Costello",39.6400,39.6400,Closed,"6146 Honey Bluff Parkway,Calder,Michigan,49628-7978","6146 Honey Bluff Parkway,Calder,Michigan,49628-7978","Flat Rate - Fixed",roni_cost2@example.com,General,32.0000,5.0000,"Veronica Costello","Check / Money order",39.6400,"Default Source",,,
+000000003,"Main Website    Main Website Store        Default Store View","Feb 19, 2026 06:14:59 PM","Hope Romero","Hope Romero",55.0000,55.0000,Pending,"Bridges and Alexander Co,55 First Court
+Non suscipit numquam,Commodi itaque commo,21615","Bridges and Alexander Co,55 First Court
+Non suscipit numquam,Commodi itaque commo,21615","Flat Rate - Fixed",tytutyzi@mailinator.com,"NOT LOGGED IN",50.0000,5.0000,"Hope Romero","Check / Money order",,,,,
+000000004,"Main Website    Main Website Store        Default Store View","Feb 19, 2026 06:16:32 PM","Carly Mayo","Carly Mayo",55.0000,55.0000,Pending,"Rhodes Vance Co,60 North Rocky Nobel Road
+Earum ex dolore qui,Esse provident cul,27121","Rhodes Vance Co,60 North Rocky Nobel Road
+Earum ex dolore qui,Esse provident cul,27121","Flat Rate - Fixed",ciwusyg@mailinator.com,"NOT LOGGED IN",50.0000,5.0000,"Carly Mayo","Check / Money order",,,,,
+000000005,"Main Website    Main Website Store        Default Store View","Feb 23, 2026 05:39:19 PM","Guy Watts","Guy Watts",43.4000,3938.5500,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,38.4000,5.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000006,"Main Website    Main Website Store        Default Store View","Feb 23, 2026 05:56:35 PM","Guy Watts","Guy Watts",43.4000,3938.5500,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,38.4000,5.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000007,"Main Website    Main Website Store        Default Store View","Feb 24, 2026 04:58:03 PM","Mariam Crane","Mariam Crane",39.0000,3539.2500,Pending,"Gilbert Dillon Trading,242 North Clarendon Avenue
+Reiciendis est et do,Deserunt minima est,952304","Gilbert Dillon Trading,242 North Clarendon Avenue
+Reiciendis est et do,Deserunt minima est,952304","Flat Rate - Fixed",qefobi@mailinator.com,"NOT LOGGED IN",34.0000,5.0000,"Mariam Crane","Check / Money order",,,,,
+000000008,"Main Website    Main Website Store        Default Store View","Feb 24, 2026 04:59:11 PM","Micah Harmon","Micah Harmon",39.0000,3539.2500,Pending,"Day and Chavez Co,669 Nobel Extension
+Minus animi volupta,Voluptatem ullamco ,Boquerón,765024","Day and Chavez Co,669 Nobel Extension
+Minus animi volupta,Voluptatem ullamco ,Boquerón,765024","Flat Rate - Fixed",vybibyzyd@mailinator.com,"NOT LOGGED IN",34.0000,5.0000,"Micah Harmon","Check / Money order",,,,,
+000000009,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 10:31:14 AM","Thane Medina","Thane Medina",70.0000,70.0000,Pending,"West and Osborne Trading,690 Old Boulevard
+Cillum laborum Null,Voluptas esse ad es,118104","West and Osborne Trading,690 Old Boulevard
+Cillum laborum Null,Voluptas esse ad es,118104","Flat Rate - Fixed",nupoba@mailinator.com,"NOT LOGGED IN",60.0000,10.0000,"Thane Medina","Check / Money order",,,,,
+000000010,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 12:43:43 PM","Alfonso Mccormick","Alfonso Mccormick",25.0000,25.0000,Pending,"Sellers and Gibbs Associates,824 West Clarendon Extension
+Voluptatem non amet,Pariatur In omnis m,575684","Sellers and Gibbs Associates,824 West Clarendon Extension
+Voluptatem non amet,Pariatur In omnis m,575684","Flat Rate - Fixed",jiheroraga@mailinator.com,"NOT LOGGED IN",20.0000,5.0000,"Alfonso Mccormick","Check / Money order",,,,,
+000000011,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 12:55:32 PM","Kellie Rodriquez","Kellie Rodriquez",25.0000,25.0000,Pending,"Hooper and Baldwin Plc,20 West White Nobel Parkway
+Ex autem cupidatat n,Expedita cumque reru,791224","Hooper and Baldwin Plc,20 West White Nobel Parkway
+Ex autem cupidatat n,Expedita cumque reru,791224","Flat Rate - Fixed",gyfip@mailinator.com,"NOT LOGGED IN",20.0000,5.0000,"Kellie Rodriquez","Check / Money order",,,,,
+000000012,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 02:22:27 PM","Guy Watts","Guy Watts",25.0000,25.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,20.0000,5.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000013,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 02:41:48 PM","Guy Watts","Guy Watts",25.0000,25.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,20.0000,5.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000014,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 02:56:03 PM","Guy Watts","Guy Watts",70.0000,70.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,60.0000,10.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000015,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 02:59:07 PM","Guy Watts","Guy Watts",35.0000,35.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,30.0000,5.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000016,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 06:07:11 PM","Guy Watts",,20.0000,20.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656",,,ashvinicreative2004@gmail.com,General,20.0000,0.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000017,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 06:43:46 PM","Guy Watts","Guy Watts",120.0000,120.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,100.0000,20.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000018,"Main Website    Main Website Store        Default Store View","Feb 25, 2026 06:44:25 PM","Guy Watts","Guy Watts",30.0000,30.0000,Processing,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,25.0000,5.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000019,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 10:27:24 AM","Emma Frye","Emma Frye",63.0000,63.0000,Pending,"Doyle and Sandoval Co,147 Green Nobel Freeway
+Sint do quia est is,Alias voluptatem lab,496965","Doyle and Sandoval Co,147 Green Nobel Freeway
+Sint do quia est is,Alias voluptatem lab,496965","Flat Rate - Fixed",naqywenocy@mailinator.com,"NOT LOGGED IN",48.0000,15.0000,"Emma Frye","Check / Money order",,,,,
+000000020,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 11:06:27 AM","Lucian Simmons","Lucian Simmons",25.0000,25.0000,Pending,"Moran and Ochoa LLC,898 Second Road
+Incidunt in nulla c,Ducimus ipsum dolo,Brokopondo,31325","Moran and Ochoa LLC,898 Second Road
+Incidunt in nulla c,Ducimus ipsum dolo,Brokopondo,31325","Flat Rate - Fixed",cycuxy@mailinator.com,"NOT LOGGED IN",20.0000,5.0000,"Lucian Simmons","Check / Money order",,,,,
+000000021,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 02:44:07 PM","Shoshana Collier",,34.0000,34.0000,Complete,"Mcpherson Park Inc,88 Rocky Fabien Street
+Quasi sit quia neces,Eiusmod blanditiis q,56955",,,xoby@mailinator.com,"NOT LOGGED IN",34.0000,0.0000,"Shoshana Collier","Check / Money order",,,,,
+000000022,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 02:54:25 PM","Linus Cole",,34.0000,34.0000,Pending,"Singleton and Sosa Co,360 Old Parkway
+In sint enim et arch,Natus sit eos amet,87834",,,ashvinicreative2004@gmail.com,General,34.0000,0.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000023,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 02:56:28 PM","Guy Watts",,68.0000,68.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656",,,ashvinicreative2004@gmail.com,General,68.0000,0.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000024,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 04:04:13 PM","Guy Watts","Linus Cole",129.0000,129.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Singleton and Sosa Co,360 Old Parkway
+In sint enim et arch,Natus sit eos amet,87834","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,129.0000,0.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000025,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 04:06:09 PM","Guy Watts","Guy Watts",136.0000,136.0000,Processing,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,126.0000,10.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000026,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 04:07:50 PM","Guy Watts","Guy Watts",126.0000,126.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,126.0000,0.0000,"Ashvin Parmar","Check / Money order",126.0000,,,,
+000000027,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 04:31:52 PM","Guy Watts","Guy Watts",65.0000,65.0000,review,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,55.0000,10.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000028,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 04:32:53 PM","Guy Watts","Guy Watts",55.0000,55.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,55.0000,0.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000029,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 05:03:06 PM","Guy Watts","Guy Watts",85.0000,85.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,85.0000,0.0000,"Ashvin Parmar","Check / Money order",85.0000,"Default Source",,,
+000000030,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 05:17:12 PM","Guy Watts","Guy Watts",65.0000,65.0000,Processing,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,55.0000,10.0000,"Ashvin Parmar","Check / Money order",,"Default Source",,,
+000000031,"Main Website    Main Website Store        Default Store View","Feb 26, 2026 05:21:59 PM","Guy Watts","Guy Watts",55.0000,55.0000,Processing,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,55.0000,0.0000,"Ashvin Parmar","Check / Money order",25.0000,,,,
+000000032,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 09:15:06 AM","Clark Frye","Clark Frye",232.0000,232.0000,Closed,"George Stuart Associates,620 South Clarendon Parkway
+Ut eligendi voluptat,Et est harum duis eu,Pelopónnisos,44483","George Stuart Associates,620 South Clarendon Parkway
+Ut eligendi voluptat,Et est harum duis eu,Pelopónnisos,44483","Flat Rate - Fixed",huze@mailinator.com,"NOT LOGGED IN",240.0000,40.0000,"Clark Frye","Check / Money order",232.0000,,,,
+000000033,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 09:16:57 AM","Jonah Delgado","Jonah Delgado",175.0000,175.0000,Pending,"Holt Potts LLC,249 New Drive
+Ab sed nobis incidun,Voluptatem ea vel ex,306225","Holt Potts LLC,249 New Drive
+Ab sed nobis incidun,Voluptatem ea vel ex,306225","Flat Rate - Fixed",xutyfili@mailinator.com,"NOT LOGGED IN",150.0000,25.0000,"Jonah Delgado","Check / Money order",,,,,
+000000034,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 09:26:00 AM","Virginia Mcdowell","Virginia Mcdowell",175.0000,175.0000,Pending,"Rich and Booth Associates,741 West Hague Extension
+Voluptate magni sit,Est officiis qui qua,Bolívar,757524","Rich and Booth Associates,741 West Hague Extension
+Voluptate magni sit,Est officiis qui qua,Bolívar,757524","Flat Rate - Fixed",jihovo@mailinator.com,"NOT LOGGED IN",150.0000,25.0000,"Virginia Mcdowell","Check / Money order",,,,,
+000000035,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 09:27:05 AM","Tad Cantu","Tad Cantu",175.0000,175.0000,Pending,"Yang and Love Inc,38 North Nobel Avenue
+Minim est deserunt p,Maiores et voluptate,Středočeský kraj,24309","Yang and Love Inc,38 North Nobel Avenue
+Minim est deserunt p,Maiores et voluptate,Středočeský kraj,24309","Flat Rate - Fixed",pyrohiti@mailinator.com,"NOT LOGGED IN",150.0000,25.0000,"Tad Cantu","Check / Money order",,,,,
+000000036,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 09:35:22 AM","Samson Murphy","Samson Murphy",175.0000,175.0000,Processing,"Noble and Booker Trading,619 West Nobel Drive
+Sunt veniam velit,Eiusmod voluptate un,475995","Noble and Booker Trading,619 West Nobel Drive
+Sunt veniam velit,Eiusmod voluptate un,475995","Flat Rate - Fixed",hyzubenupu@mailinator.com,"NOT LOGGED IN",150.0000,25.0000,"Samson Murphy","Check / Money order",,,,,
+000000037,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 10:02:20 AM","Ashton Wilkerson","Ashton Wilkerson",175.0000,175.0000,"On Hold","Kidd Whitehead Trading,44 New Drive
+Cum quam sint ea cup,In odio nesciunt qu,Officia voluptate la,920844","Kidd Whitehead Trading,44 New Drive
+Cum quam sint ea cup,In odio nesciunt qu,Officia voluptate la,920844","Flat Rate - Fixed",tudelejisu@mailinator.com,"NOT LOGGED IN",150.0000,25.0000,"Ashton Wilkerson","Check / Money order",,,,,
+000000029-1,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 10:49:36 AM","Guy Watts","Guy Watts",85.0000,85.0000,Canceled,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,85.0000,0.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000038,"Main Website    Main Website Store        Default Store View","Feb 27, 2026 11:10:26 AM","Olivia Frazier","Olivia Frazier",40.0000,40.0000,Closed,"Duran Hayes Co,758 East Oak Freeway
+Non nostrud anim qui,Voluptas rem sunt a,Commewijne,948114","Duran Hayes Co,758 East Oak Freeway
+Non nostrud anim qui,Voluptas rem sunt a,Commewijne,948114","Flat Rate - Fixed",nitodekudi@mailinator.com,"NOT LOGGED IN",35.0000,5.0000,"Olivia Frazier","Check / Money order",40.0000,,,,
+000000039,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 10:31:19 AM","Guy Watts","Guy Watts",78.5000,78.5000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,65.0000,20.0000,"Ashvin Parmar","Cash On Delivery",78.5000,"Default Source",,,
+000000040,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 11:38:54 AM","Guy Watts","Guy Watts",114.0000,114.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,104.0000,10.0000,"Ashvin Parmar","Cash On Delivery",74.0000,"Default Source",,,
+000000040-1,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 12:36:48 PM","Guy Watts","Guy Watts",57.0000,57.0000,Canceled,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000041,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 02:14:42 PM","Guy Watts","Guy Watts",25.0000,25.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,20.0000,5.0000,"Ashvin Parmar","Bank Transfer Payment",,"Default Source",,,
+000000042,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 02:38:50 PM","Guy Watts","Guy Watts",50.0000,50.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,40.0000,10.0000,"Ashvin Parmar","Cash On Delivery",50.0000,"Default Source",,,
+000000043,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 03:01:55 PM","Elmo Holden","Elmo Holden",65.0000,65.0000,Pending,"Ferguson and Rodgers Plc,Error esse in elige
+Libero ad irure quia
+Excepturi numquam qu,Aut ex optio et ess,Anim qui libero quo ,99794","Ferguson and Rodgers Plc,Error esse in elige
+Libero ad irure quia
+Excepturi numquam qu,Aut ex optio et ess,Anim qui libero quo ,99794","Flat Rate - Fixed",lymati@mailinator.com,Retailer,55.0000,10.0000,"Coby Watts","Cash On Delivery",,,,,
+000000044,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 03:07:23 PM","Guy Watts","Guy Watts",60.0000,60.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,VIP,45.0000,15.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000045,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 05:03:40 PM","Guy Watts","Guy Watts",57.0000,57.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",57.0000,"Default Source",,,
+000000046,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 05:06:39 PM","Guy Watts","Guy Watts",57.0000,57.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",57.0000,"Default Source",,,
+000000049,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 05:57:15 PM","Vladimir Holmes","Vladimir Holmes",53.3000,53.3000,Closed,"Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,40220","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Flat Rate - Fixed",testCompany@gmail.com,VIP,40.0000,10.0000,"Test User","Cash On Delivery",53.3000,,,,
+000000051,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 06:01:22 PM","Cyrus Cantu","Vladimir Holmes",63.7100,63.7100,Pending,"Thomas and Olson LLC,Fuga Sint non minus
+Facere id suscipit v
+Pariatur Minus tota,Sint ut aut id archi,66207","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Flat Rate - Fixed",testCompany@gmail.com,General,45.0000,15.0000,"Test User","Cash On Delivery",,,,,
+000000052,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 06:17:16 PM","Cyrus Cantu","Vladimir Holmes",22.3200,22.3200,Pending,"Thomas and Olson LLC,Fuga Sint non minus
+Facere id suscipit v
+Pariatur Minus tota,Sint ut aut id archi,California,66207","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Flat Rate - Fixed",testCompany@gmail.com,VIP,16.0000,5.0000,"Test User","Cash On Delivery",,,,,
+000000053,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 06:27:05 PM","Cyrus Cantu","Vladimir Holmes",58.8400,58.8400,Pending,"Thomas and Olson LLC,Fuga Sint non minus
+Facere id suscipit v
+Pariatur Minus tota,Sint ut aut id archi,California,66207","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Flat Rate - Fixed",testCompany@gmail.com,General,45.0000,15.0000,"Test User","Cash On Delivery",,,,,
+000000054,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 06:28:42 PM","Cyrus Cantu","Vladimir Holmes",156.9800,156.9800,Pending,"Thomas and Olson LLC,Fuga Sint non minus
+Facere id suscipit v
+Pariatur Minus tota,Sint ut aut id archi,California,66207","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Best Way - Table Rate",testCompany@gmail.com,General,156.0000,5.0000,"Test User","Cash On Delivery",,,,,
+000000055,"Main Website    Main Website Store        Default Store View","Mar 2, 2026 06:29:20 PM","Cyrus Cantu","Vladimir Holmes",156.9800,156.9800,Pending,"Thomas and Olson LLC,Fuga Sint non minus
+Facere id suscipit v
+Pariatur Minus tota,Sint ut aut id archi,California,66207","Jenkins and Garcia Plc,Aut voluptates odio 
+Obcaecati lorem labo
+Neque et ex tempora,Dolor architecto in ,California,40220","Best Way - Table Rate",testCompany@gmail.com,General,156.0000,5.0000,"Test User","Cash On Delivery",,,,,
+000000056,"Main Website    Main Website Store        Default Store View","Mar 3, 2026 10:28:27 AM","Guy Watts","Guy Watts",57.0000,57.0000,Closed,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",0.0000,,,,
+000000057,"Main Website    Main Website Store        Default Store View","Mar 3, 2026 10:33:14 AM","Guy Watts","Guy Watts",57.0000,57.0000,Processing,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000058,"Main Website    Main Website Store        Default Store View","Mar 3, 2026 11:07:40 AM","Guy Watts","Guy Watts",70.8000,70.8000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,60.8000,10.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000059,"Main Website    Main Website Store        Default Store View","Mar 3, 2026 06:37:28 PM","Hector Roberson","Hector Roberson",300.0000,300.0000,Pending,"233 East Rocky Second Street
+Eligendi culpa numqu
+Sit est eu illo qui,Alias omnis duis qui,554404","233 East Rocky Second Street
+Eligendi culpa numqu
+Sit est eu illo qui,Alias omnis duis qui,554404","Flat Rate - Fixed",fedi@mailinator.com,"NOT LOGGED IN",240.0000,60.0000,"Hector Roberson","Cash On Delivery",,,,,
+000000060,"Main Website    Main Website Store        Default Store View","Mar 3, 2026 06:53:03 PM","Levi Sosa","Levi Sosa",50.0000,50.0000,Pending,"109 East Green Cowley Boulevard
+Quaerat cumque alias
+Ipsa quas mollitia,Voluptatibus quibusd,Reiciendis ut est q,99368","109 East Green Cowley Boulevard
+Quaerat cumque alias
+Ipsa quas mollitia,Voluptatibus quibusd,Reiciendis ut est q,99368","Flat Rate - Fixed",vubetowyqi@mailinator.com,"NOT LOGGED IN",40.0000,10.0000,"Levi Sosa","Check / Money order",,,,,
+000000061,"Main Website    Main Website Store        Default Store View","Mar 5, 2026 10:12:06 AM","Clarke Mcfadden","Clarke Mcfadden",57.0000,57.0000,Pending,"63 Oak Boulevard
+Voluptatum do aut in
+Vel est ex in numqu,Ea adipisicing tempo,56104","63 Oak Boulevard
+Voluptatum do aut in
+Vel est ex in numqu,Ea adipisicing tempo,56104","Flat Rate - Fixed",dofecono@mailinator.com,"NOT LOGGED IN",52.0000,5.0000,"Clarke Mcfadden","Cash On Delivery",,,,,
+000000062,"Main Website    Main Website Store        Default Store View","Mar 5, 2026 10:14:20 AM","Guy Watts","Guy Watts",57.0000,57.0000,Complete,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",,"Default Source",,,
+000000063,"Main Website    Main Website Store        Default Store View","Mar 6, 2026 05:09:18 PM","Madeson Torres","Madeson Torres",59.0000,59.0000,Pending,"60 First Drive
+Et odit suscipit omn
+Libero nihil optio,Itaque saepe placeat,64650","60 First Drive
+Et odit suscipit omn
+Libero nihil optio,Itaque saepe placeat,64650","Flat Rate - Fixed",byqymyk@mailinator.com,"NOT LOGGED IN",54.0000,5.0000,"Madeson Torres","Cash On Delivery",,,,,
+000000064,"Main Website    Main Website Store        Default Store View","Mar 6, 2026 05:16:54 PM","Guy Watts","Guy Watts",57.0000,57.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,52.0000,5.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000065,"Main Website    Main Website Store        Default Store View","Mar 6, 2026 05:18:32 PM","Guy Watts","Guy Watts",175.0000,175.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,160.0000,15.0000,"Ashvin Parmar","Check / Money order",,,,,
+000000066,"Main Website    Main Website Store        Default Store View","Mar 6, 2026 05:24:53 PM","Guy Watts","Guy Watts",183.0000,183.0000,Pending,"Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Jacobson Holder LLC,17 Clarendon Avenue
+Et reprehenderit ad,Quas aliquam ratione,88656","Flat Rate - Fixed",ashvinicreative2004@gmail.com,General,158.0000,25.0000,"Ashvin Parmar","Cash On Delivery",,,,,
+000000067,"Main Website    Main Website Store        Default Store View","Mar 6, 2026 05:25:57 PM","Colette Harrington","Colette Harrington",57.0000,57.0000,Pending,"17 New Freeway
+Duis dolor consequun
+Non quo labore quis,Cupiditate possimus,531","17 New Freeway
+Duis dolor consequun
+Non quo labore quis,Cupiditate possimus,531","Flat Rate - Fixed",neny@mailinator.com,"NOT LOGGED IN",52.0000,5.0000,"Colette Harrington","Cash On Delivery",,,,,

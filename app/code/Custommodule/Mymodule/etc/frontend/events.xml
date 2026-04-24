@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="customer_login">
+        <observer
+name="customer_login_observer"
+instance="Custommodule\Mymodule\Observer\CustomerLoginObserver"/>
+    </event>
+    <event name="custom_demo_event">
+        <observer name="custom_demo_observer"
+              instance="Custommodule\Mymodule\Observer\DemoObserver"/>
+    </event>
+    <!-- <event name="custom_demo_event">
+        <observer name="custom_demo_observer"
+              instance="Custommodule\Mymodule\Observer\CustomerLoginObserver"/>
+    </event> -->
+    <event name="catalog_product_save_after">
+        <observer name="after_product_save"
+              instance="Custommodule\Mymodule\Observer\ProductAfterSaveObserver"/>
+    </event>
+</config>

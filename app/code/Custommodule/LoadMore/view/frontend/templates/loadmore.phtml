@@ -1,0 +1,84 @@
+<?php
+$categoryId = $block->getCurrentCategoryId();
+// echo $categoryId;
+// die;
+?>
+
+<button type="button" id="load-more">Load More</button>
+
+<!-- <script>
+    require(['jquery'], function($) {
+
+        var page = 2;
+        var categoryId = '<?= $categoryId ?>';
+
+        $('#load-more').on('click', function(e) {
+            e.preventDefault();
+
+            $.ajax({
+                url: '<?= $block->getUrl("loadmore/index/loadmore") ?>',
+                type: 'GET',
+                data: {
+                    page: page,
+                    category_id: categoryId
+                },
+                beforeSend: function() {
+                    $('#load-more').text('Loading...');
+                },
+                success: function(response) {
+                    console.log(response);
+                    let container = $('ol.products.list.items.product-items');
+
+                    if (response.trim() === '') {
+                        $('#load-more').hide(); 
+                    } else {
+                        container.append(response);
+                        page++;
+                        $('#load-more').text('Load More');
+                    }
+                },
+                error: function() {
+                    console.log('AJAX Error');
+                }
+            });
+
+        });
+
+    });
+</script> -->
+<script>
+    require(['jquery'], function($) {
+
+        var page = 2;
+
+        $(document).on('click', '#load-more', function(e) {
+            e.preventDefault();
+
+            $.ajax({
+                url: '<?= $block->getUrl("loadmore/index/loadmore") ?>',
+                type: 'GET',
+                data: {
+                    page: page,
+                    category_id: '<?= $categoryId ?>'
+                },
+                success: function(response) {
+
+                    // console.log('Response length:', response.length);
+
+                    let container = $('ol.products.list.items.product-items');
+
+                    // console.log('Container found:', container.length);
+
+                    container.append(response);
+
+                    page++;
+                },
+                error: function(xhr) {
+                    console.log('AJAX Error');
+                }
+            });
+
+        });
+
+    });
+</script>

@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<page layout="2columns-left" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- Move review section -->
+        <!-- <move element="product.info.review" destination="content" after="product.info.main"/> -->
+        <!-- Change template -->
+        <!-- <referenceBlock name="product.info.review">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">Magento_Review::review.phtml</argument>
+            </action>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="product.info.review">
+            <block class="Magento\Review\Block\Product\View\ListView"
+           name="product_review_list"
+           template="Magento_Review::review.phtml"/>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="product.info.review">
+            <block class="Magento\Review\Block\Product\View\ListView"
+           name="product_review_list"
+           template="Magento_Review::review/list.phtml"/>
+        </referenceBlock> -->
+        <referenceBlock name="product.info.details">
+            <block class="Magento\Framework\View\Element\Template"
+           name="custom.tab"
+           template="Magento_Review::custom_tab.phtml"
+           group="detailed_info">
+                <arguments>
+                    <argument name="title" xsi:type="string">Custom Tab</argument>
+                </arguments>
+            </block>
+        </referenceBlock>
+        <referenceBlock name="product.attributes"
+        >
+            <!-- template="Magento_Review::product/view/attributes.phtml" -->
+            <arguments>
+                <argument name="title" xsi:type="string">Specifications</argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>

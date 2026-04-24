@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="1column" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+     <head>
+        <!-- <title>my module</title> -->
+        <css src="Custommodule_Mymodule::css/custom-styles.css"/>
+    </head>
+    <body>
+        <referenceContainer name="content">
+            <block class="Custommodule\Mymodule\Block\Index" name="test" template="Custommodule_Mymodule::Index.phtml">
+            </block>
+            <block class="Custommodule\Mymodule\Block\Employee" name="employee" template="Custommodule_Mymodule::Employee.phtml" >
+            </block>
+            <block class="Magento\Cms\Block\Block" name="unick_block_name">
+            <arguments>
+              <argument name="block_id" xsi:type="string">homepage-custom</argument>
+            </arguments>
+          </block>
+        </referenceContainer>
+        <referenceContainer name="content">
+            <block class="Custommodule\Mymodule\Block\Slider"
+                   name="product.slider"
+                   template="Custommodule_Mymodule::Slider.phtml"/>
+        </referenceContainer>
+    </body>
+</page>
+    

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <resource id="Custommodule_Adminemp::main" title="Employee">
+                    <resource id="Custommodule_Adminemp::employees" title="Grid"/>
+                    <!-- <resource id="Custommodule_Adminemp::add" title="Add Employee" sortOrder="20"/>
+                    <resource id="Custommodule_Adminemp::export" title="Export" sortOrder="10"/> -->
+                    <resource id="Custommodule_Adminemp::employeeApi" title="Allow Employee API" sortOrder="10"/>
+
+                </resource>
+            </resource>
+        </resources>
+    </acl>
+</config>

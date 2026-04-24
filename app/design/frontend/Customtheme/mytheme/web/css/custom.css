@@ -1,0 +1,173 @@
+/* full header white */
+
+
+.page-header,
+.header.panel,
+.header.content,
+.navigation,
+.nav-sections,
+.nav-sections-item-content{
+    background:#ffffff !important;
+}
+
+/* header row */
+/* header row */
+.header.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* language left */
+.switcher-language {
+    position: absolute;
+    left: 20px;
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* logo center */
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* right icons */
+.navigation .block-search,
+.navigation .authorization-link-login,
+.navigation .wishlist,
+.navigation .minicart-wrapper {
+    margin-left: auto;
+}
+
+.header.content{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    padding:25px 0;
+}
+
+
+
+/* logo center */
+
+.logo{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    float:none !important;
+}
+
+.logo img{
+    width:100px;
+}
+
+/* navbar */
+
+.navigation{
+    display:flex;
+    align-items:center;
+    padding:15px 40px;
+    margin-top:20px;
+}
+
+/* menu left */
+
+.navigation ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+
+/* push right icons */
+
+.navigation .block-search{
+    margin-left:auto;
+}
+
+
+
+/* icons */
+
+.navigation .authorization-link-login,
+.navigation .wishlist,
+.navigation .minicart-wrapper{
+    margin-left:20px;
+    display:flex;
+    align-items:center;
+}
+
+/* icon size */
+
+.navigation svg,
+.navigation img{
+    width:18px;
+    height:18px;
+}
+/* language switcher */
+
+.switcher-language {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.switcher-language a {
+    text-decoration: none;
+    color: #000;
+}
+
+.switcher-language span {
+    color: #999;
+}
+
+/*footer*/
+/* main footer */
+.footer{
+  background-color: white;
+}
+.page-footeer{
+    background-color: white;
+}
+.custom-footer{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 40px;
+    border-top:1px solid #ddd;
+    background:#fff;
+}
+
+/* logo */
+.page-wrapper .page-footer {
+    background-color: #fff;
+}
+.footer-left img{
+    height:30px;
+}
+
+/* social */
+
+.footer-right{
+    display:flex;
+    gap:15px;
+}
+
+.footer-right img{
+    width:22px;
+    height:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* hover effect */
+
+.footer-right img:hover{
+    opacity:0.6;
+}

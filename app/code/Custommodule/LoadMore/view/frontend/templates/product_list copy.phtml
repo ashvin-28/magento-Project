@@ -1,0 +1,24 @@
+<?php
+$products = $block->getProducts();
+$listBlock = $block->getLayout()->createBlock(\Magento\Catalog\Block\Product\ListProduct::class);
+?>
+
+<?php foreach ($products as $_product): ?>
+    <li class="product-item">
+
+        <a href="<?= $_product->getProductUrl() ?>">
+
+            <img src="<?= $listBlock->getImage($_product, 'category_page_grid')->getImageUrl(); ?>" />
+
+            <h3><?= $_product->getName(); ?></h3>
+
+            <span class="price">
+                <?= $listBlock->getProductPrice($_product); ?>
+            </span>
+
+        </a>
+
+        <?= $listBlock->getProductDetailsHtml($_product); ?>
+
+    </li>
+<?php endforeach; ?>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+        <preference
+for="Magento\Customer\Controller\Account\LoginPost"
+type="Custommodule\Mymodule\Controller\Account\LoginPost"/>
+        <type name="Magento\Catalog\Model\Product">
+                <plugin name="change_product_name"
+                type="Custommodule\Mymodule\Plugin\ProductPlugin"
+                sortOrder="10"/>
+        </type>
+        <type name="Magento\Framework\Pricing\PriceCurrencyInterface">
+                <plugin name="custom_price_format"
+                type="Custommodule\Mymodule\Plugin\PricePlugin"
+                sortOrder="10"/>
+        </type>
+        <type name="Magento\ConfigurableProduct\Block\Product\View\Type\Configurable">
+                <plugin name="add_custom_attributes_to_json" type="Custommodule\Mymodule\Plugin\Product\View\Type\ConfigurablePlugin" />
+        </type>
+        <!-- <type name="Magento\ConfigurableProduct\Block\Product\View\Type\Configurable">
+                <plugin name="anshu_configurable_product_configurable"
+                    type="Custommodule\Mymodule\Block\ConfigurableProduct\Product\View\Type\Configurable"
+                    sortOrder="1"/>
+        </type> -->
+</config>

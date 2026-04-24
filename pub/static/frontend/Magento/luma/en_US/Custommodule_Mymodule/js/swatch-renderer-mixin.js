@@ -1,0 +1,1 @@
+/var/www/html/magento2/app/code/Custommodule/Mymodule/view/frontend/web/js/swatch-renderer-mixin.js

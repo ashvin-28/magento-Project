@@ -1,0 +1,54 @@
+<?php
+$emp = $block->getEditData();
+?>
+
+<form method="POST"
+    action="<?= $block->getUrl('mymodule/index/save') ?>"
+    enctype="multipart/form-data">
+
+    <input type="hidden" name="emp_id" value="<?= $emp ? $emp->getemp_id() : '' ?>">
+
+    <div>
+        <label>First Name</label>
+        <input type="text" name="fname"
+            value="<?= $emp ? $emp->getemp_fname() : '' ?>">
+    </div>
+
+    <div>
+        <label>Last Name</label>
+        <input type="text" name="lname"
+            value="<?= $emp ? $emp->getemp_lname() : '' ?>">
+    </div>
+
+    <div>
+        <label>Hobbies</label>
+
+        <?php
+        $hobbies = $emp ? explode(',', $emp->gethobbies()) : [];
+        ?>
+
+        <input type="checkbox" name="hobbies[]" value="Playing"
+            <?= in_array('Playing', $hobbies) ? 'checked' : '' ?>> Playing
+
+        <input type="checkbox" name="hobbies[]" value="Reading"
+            <?= in_array('Reading', $hobbies) ? 'checked' : '' ?>> Reading
+    </div>
+
+    <div>
+        <label>Gender</label>
+
+        <input type="radio" name="gender" value="Male"
+            <?= ($emp && $emp->getgender() == 'Male') ? 'checked' : '' ?>> Male
+
+        <input type="radio" name="gender" value="Female"
+            <?= ($emp && $emp->getgender() == 'Female') ? 'checked' : '' ?>> Female
+    </div>
+
+    <div>
+        <label>Image</label>
+        <input type="file" name="image">
+    </div>
+
+    <button type="submit">Save</button>
+
+</form>

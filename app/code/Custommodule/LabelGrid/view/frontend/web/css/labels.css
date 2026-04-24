@@ -1,0 +1,123 @@
+.product-item-info,
+.product-item {
+    position: relative !important;
+}
+
+.product-labels-wrapper {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    z-index: 99 !important;
+    pointer-events: none !important;
+}
+
+.custom-label {
+    display: inline-block !important;
+    padding: 5px 12px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    border-radius: 3px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    color: #ffffff !important;
+    pointer-events: auto !important;
+    white-space: nowrap !important;
+    transition: transform 0.2s ease !important;
+    position: absolute !important;
+}
+
+.custom-label-top-left {
+    top: 10px !important;
+    left: 10px !important;
+    right: auto !important;
+    bottom: auto !important;
+}
+
+.custom-label-top-right {
+    top: 10px !important;
+    right: 10px !important;
+    left: auto !important;
+    bottom: auto !important;
+}
+
+.custom-label-bottom-left {
+    bottom: 10px !important;
+    left: 10px !important;
+    top: auto !important;
+    right: auto !important;
+}
+
+.custom-label-bottom-right {
+    bottom: 10px !important;
+    right: 10px !important;
+    top: auto !important;
+    left: auto !important;
+}
+
+.custom-label-center {
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    right: auto !important;
+    bottom: auto !important;
+}
+
+/* Stack multiple labels in same position */
+/* .custom-label-top-left:nth-child(1) {
+    top: 10px !important;
+}
+.custom-label-top-left:nth-child(2) {
+    top: 45px !important;
+}
+.custom-label-top-left:nth-child(3) {
+    top: 80px !important;
+}
+
+.custom-label-top-right:nth-child(1) {
+    top: 10px !important;
+}
+.custom-label-top-right:nth-child(2) {
+    top: 45px !important;
+}
+.custom-label-top-right:nth-child(3) {
+    top: 80px !important;
+}
+
+.custom-label-bottom-left:nth-child(1) {
+    bottom: 10px !important;
+}
+.custom-label-bottom-left:nth-child(2) {
+    bottom: 45px !important;
+}
+.custom-label-bottom-left:nth-child(3) {
+    bottom: 80px !important;
+}
+
+.custom-label-bottom-right:nth-child(1) {
+    bottom: 10px !important;
+}
+.custom-label-bottom-right:nth-child(2) {
+    bottom: 45px !important;
+}
+.custom-label-bottom-right:nth-child(3) {
+    bottom: 80px !important;
+} */
+
+.custom-label-top-left:first-of-type {
+    top: 10px !important;
+}
+
+.custom-label-top-left ~ .custom-label-top-left {
+    top: 45px !important;
+}
+
+.custom-label-top-right:first-of-type {
+    top: 10px !important;
+}
+
+.custom-label-top-right ~ .custom-label-top-right {
+    top: 45px !important;
+}

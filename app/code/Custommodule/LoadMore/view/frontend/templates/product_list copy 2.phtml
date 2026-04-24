@@ -1,0 +1,24 @@
+<?php
+$products = $block->getProducts();
+?>
+
+<?php foreach ($products as $_product): ?>
+    <li class="item product product-item">
+
+        <a href="<?= $_product->getProductUrl() ?>" class="product-item-link">
+
+            <!-- Product Image -->
+            <img src="<?= $block->getImageUrl($_product); ?>" alt="<?= $_product->getName(); ?>" />
+
+            <!-- Product Name -->
+            <h3><?= $_product->getName(); ?></h3>
+
+            <!-- Product Price -->
+            <div class="price-box">
+                <?= $block->getProductPrice($_product); ?>
+            </div>
+
+        </a>
+
+    </li>
+<?php endforeach; ?>

@@ -1,0 +1,20 @@
+<?php
+
+/**
+ * @var $block \Custommodule\LabelGrid\Block\Product\Label
+ */
+?>
+<?php $labels = $block->getLabelData(); ?>
+<div class="product-labels-wrapper">
+    <?php foreach ($labels as $label): ?>
+        <?php
+
+        $position = $label['position'] ?? 'top-left';
+        $bgColor = $label['color'] ?? '#d11b1b';
+        ?>
+        <span class="custom-label custom-label-<?= $this->escapeHtmlAttr($position) ?>"
+            style="background-color: <?= $this->escapeHtmlAttr($bgColor) ?>;">
+            <?= $this->escapeHtml($label['name']) ?>
+        </span>
+    <?php endforeach; ?>
+</div>

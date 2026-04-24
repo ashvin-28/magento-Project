@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- <referenceContainer name="content">
+            <block class="Magento\Framework\View\Element\Template"
+                   name="load.more.button"
+                   template="Custommodule_LoadMore::loadmore.phtml"/>
+        </referenceContainer> -->
+        <!-- <referenceBlock name="content">
+            <block class="Magento\Framework\View\Element\Template"
+                   name="load.more.button"
+                   template="Custommodule_LoadMore::loadmore.phtml"
+                   after="pages"/>
+        </referenceBlock> -->
+        <referenceContainer name="content">
+            <block class="Custommodule\LoadMore\Block\LoadMore"
+           name="load.more"
+           template="Custommodule_LoadMore::loadmore.phtml"
+           after="category.products.list"/>
+        </referenceContainer>
+    </body>
+</page>

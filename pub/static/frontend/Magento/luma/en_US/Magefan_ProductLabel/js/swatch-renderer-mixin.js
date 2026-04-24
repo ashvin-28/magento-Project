@@ -1,0 +1,1 @@
+/var/www/html/magento2/app/code/Magefan/ProductLabel/view/frontend/web/js/swatch-renderer-mixin.js

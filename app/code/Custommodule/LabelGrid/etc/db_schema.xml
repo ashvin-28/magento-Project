@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="labels" resource="default" engine="innodb" comment="Label Table">
+        <column xsi:type="int" name="label_id" identity="true"  unsigned="true"  nullable="false" comment="Label Name"/>
+        <column xsi:type="varchar" name="name" length="255" nullable="false" comment="Label Name"/>
+        <column xsi:type="varchar" name="color" length="255" nullable="true" comment="Color Hex"/>
+        <column xsi:type="varchar" name="position" length="255" nullable="true" comment="Position top-bottom"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="label_id"/>
+        </constraint>
+    </table>
+</schema>

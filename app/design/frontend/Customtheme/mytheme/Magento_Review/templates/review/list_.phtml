@@ -1,0 +1,37 @@
+<?php
+echo 123;
+die;
+$reviewsCollection = $block->getReviewsCollection();
+$reviews = $reviewsCollection ? $reviewsCollection->getItems() : [];
+// echo '<pre>';
+// print_r($reviews);
+// die;
+?>
+
+<?php if (!empty($reviews)): ?>
+    <div class="review-list">
+        <?php foreach ($reviews as $review): ?>
+            <div class="review-item">
+
+                <div class="review-title">
+                    <?= $block->escapeHtml($review->getTitle()); ?>
+                </div>
+
+                <div class="review-rating">
+                    ⭐ <?= round($review->getRatingSummary() / 20); ?>/5
+                </div>
+
+                <div class="review-detail">
+                    <?= $block->escapeHtml($review->getDetail()); ?>
+                </div>
+
+                <div class="review-author">
+                    By <?= $block->escapeHtml($review->getNickname()); ?>
+                </div>
+
+            </div>
+        <?php endforeach; ?>
+    </div>
+<?php else: ?>
+    <p>No Reviews Yet</p>
+<?php endif; ?>

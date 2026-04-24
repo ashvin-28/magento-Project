@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="employee" resource="default" comment="Employee table">
+        <column xsi:type="int" name="emp_id" identity="true" comment="id Auto Increment" />
+        <column xsi:type="varchar" name="emp_fname" length="1024" nullable="false" comment="Emp First Name" />
+        <column xsi:type="varchar" name="emp_lname" length="1024" nullable="false" comment="Emp Last Name" />
+        <column xsi:type="varchar" name="image_field_name" nullable="false" length="255" comment="Image Path Field"/>
+        <column xsi:type="varchar" name="gender" nullable="false" length="20" default="inactive" comment="gender"/>
+        <column xsi:type="varchar" name="hobbies" nullable="false" length="20" default="inactive" comment="hobbies"/>
+
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="emp_id" />
+        </constraint>
+    </table>
+</schema>

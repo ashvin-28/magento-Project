@@ -1,0 +1,18 @@
+<div class="switcher-language">
+    <?php
+      $stores = $block->getStores();
+      $i = 0;
+     $total = count($stores);
+    ?>
+    <?php foreach ($stores as $_lang): ?>
+        <?php if ($_lang->getCode() != 'default'): ?>
+            <a href="<?= $_lang->getBaseUrl() ?>">
+                <?= strtoupper($_lang->getCode()) ?>
+
+            </a>
+             <?php if (++$i < $total - 1): ?>
+            <span>|</span>
+        <?php endif; ?>
+        <?php endif; ?>
+    <?php endforeach; ?>
+</div>

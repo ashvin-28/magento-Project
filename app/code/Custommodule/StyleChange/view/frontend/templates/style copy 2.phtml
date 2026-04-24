@@ -1,0 +1,20 @@
+<?php
+
+/**
+ * Style General template
+ */
+?>
+<div class="product-style" id="product-style-general">
+    <strong><?= __('Style General:') ?></strong>
+    <span class="style-general-value" id="style-general-value">
+        <?= __('Loading...') ?>
+    </span>
+</div>
+
+<script type="text/x-magento-init">
+    {
+        "#product-style-general": {
+            "Custommodule_StyleChange/js/style-updater": {}
+        }
+    }
+</script>

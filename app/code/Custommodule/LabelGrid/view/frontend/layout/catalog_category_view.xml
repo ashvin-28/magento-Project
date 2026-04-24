@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<page layout="2columns-left"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="Custommodule_LabelGrid::css/labels.css"/>
+    </head>
+    <body>
+        <!-- <referenceContainer name="content">
+            !Corrected XML Class Path 
+            <block class="Custommodule\LabelGrid\Block\Product\Label" 
+       name="custom.product.block" 
+       template="Custommodule_LabelGrid::product/labels.phtml" 
+       before="-"/>
+        </referenceContainer> -->
+        <!-- "category.product.addto" ya "product.info.type" aksar loop ke andar render hote hain -->
+        <!-- <referenceBlock name="category.product.addto">
+            <block class="Custommodule\LabelGrid\Block\Product\Label" 
+                   name="category.product.label" 
+                   template="Custommodule_LabelGrid::product/labels.phtml" />
+        </referenceBlock> -->
+        <!-- <referenceBlock name="category.products.list">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">Custommodule_LabelGrid::product/list.phtml</argument>
+            </action>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="category.products.list">
+            <block class="Custommodule\LabelGrid\Block\Product\Label" name="category.product.label" template="Custommodule_LabelGrid::product/labels.phtml" />
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">Custommodule_LabelGrid::product/list.phtml</argument>
+            </action>
+        </referenceBlock> -->
+        <referenceContainer name="content">
+            <referenceBlock name="category.products.list">
+                <block class="Custommodule\LabelGrid\Block\Product\Label" 
+                       name="category.product.label" 
+                       template="Custommodule_LabelGrid::product/labels.phtml" />
+            </referenceBlock>
+        </referenceContainer>
+    </body>
+</page>

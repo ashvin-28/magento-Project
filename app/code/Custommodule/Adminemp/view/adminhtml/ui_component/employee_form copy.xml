@@ -1,0 +1,175 @@
+<?xml version="1.0"?>
+<form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      component="Magento_Ui/js/form/form"
+      xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
+
+    <argument name="data" xsi:type="array">
+        <item name="js_config" xsi:type="array">
+            <item name="provider" xsi:type="string">employee_form.employee_form_data_source</item>
+        </item>
+        <item name="label" xsi:type="string" translate="true">Employee Form</item>
+        <item name="template" xsi:type="string">templates/form/collapsible</item>
+    </argument>
+
+    <settings>
+        <namespace>employee_form</namespace>
+        <dataScope>data</dataScope>
+        <deps>
+            <dep>employee_form.employee_form_data_source</dep>
+        </deps>
+    </settings>
+
+    <dataSource name="employee_form_data_source">
+
+        <argument name="data" xsi:type="array">
+            <item name="js_config" xsi:type="array">
+                <item name="component" xsi:type="string">Magento_Ui/js/form/provider</item>
+            </item>
+        </argument>
+
+        <argument name="dataProvider" xsi:type="configurableObject">
+            <argument name="class" xsi:type="string">Custommodule\Adminemp\Model\Employee\FormDataProvider</argument>
+            <argument name="name" xsi:type="string">employee_form_data_source</argument>
+            <argument name="primaryFieldName" xsi:type="string">entity_id</argument>
+            <argument name="requestFieldName" xsi:type="string">entity_id</argument>
+        </argument>
+
+        <settings>
+            <submitUrl path="employee/index/save"/>
+        </settings>
+
+    </dataSource>
+
+    <fieldset name="general">
+        <settings>
+            <label translate="true">Employee Information</label>
+        </settings>
+
+        <field name="entity_id" formElement="input">
+            <settings>
+                <dataType>text</dataType>
+                <visible>false</visible>
+                <dataScope>entity_id</dataScope>
+            </settings>
+        </field>
+
+        <field name="name" formElement="input" sortOrder="10">
+            <settings>
+                <label translate="true">Name</label>
+                <dataType>text</dataType>
+                <dataScope>name</dataScope>
+                <validation>
+                    <rule name="required-entry" xsi:type="boolean">true</rule>
+                </validation>
+            </settings>
+        </field>
+
+        <field name="description" formElement="textarea" sortOrder="20">
+            <settings>
+                <label translate="true">Address</label>
+                <dataType>text</dataType>
+                <dataScope>description</dataScope>
+            </settings>
+        </field>
+
+        <field name="image" formElement="imageUploader" sortOrder="30">
+            <settings>
+                <label translate="true">Profile Image</label>
+                <dataType>string</dataType>
+            </settings>
+            <formElements>
+                <imageUploader>
+                    <settings>
+                        <allowedExtensions>jpg jpeg png</allowedExtensions>
+                        <maxFileSize>2097152</maxFileSize>
+                        <uploaderConfig>
+                            <param xsi:type="url" name="url" path="employee/index/upload"/>
+                        </uploaderConfig>
+                        <previewTmpl>Magento_Catalog/image-preview</previewTmpl>
+                    </settings>
+                </imageUploader>
+            </formElements>
+        </field>
+
+        <field name="marriedstatus" formElement="select" sortOrder="40">
+            <settings>
+                <label translate="true">Married</label>
+                <dataType>number</dataType>
+                <dataScope>marriedstatus</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options class="Magento\Config\Model\Config\Source\Yesno"/>
+                    </settings>
+                </select>
+            </formElements>
+        </field>
+
+        <field name="dob" formElement="date" sortOrder="50">
+            <settings>
+                <label translate="true">Date of Birth</label>
+                <dataType>date</dataType>
+                <dataScope>dob</dataScope>
+            </settings>
+        </field>
+
+        <!-- <field name="gender" formElement="select" sortOrder="60">
+            <settings>
+                <label translate="true">Gender</label>
+                <dataType>text</dataType>
+                <dataScope>gender</dataScope>
+            </settings>
+            <formElements>
+                <select>
+                    <settings>
+                        <options>
+                            <option name="male" xsi:type="array">
+                                <item name="value" xsi:type="string">male</item>
+                                <item name="label" xsi:type="string">Male</item>
+                            </option>
+                            <option name="female" xsi:type="array">
+                                <item name="value" xsi:type="string">female</item>
+                                <item name="label" xsi:type="string">Female</item>
+                            </option>
+                        </options>
+                    </settings>
+                </select>
+            </formElements>
+        </field> -->
+
+<field name="gender" formElement="select" sortOrder="60">
+    <settings>
+        <label translate="true">Gender</label>
+        <dataType>text</dataType>
+        <dataScope>gender</dataScope>
+    </settings>
+
+    <formElements>
+        <select>
+            <settings>
+                <options class="Custommodule\Adminemp\Model\Config\Source\Gender"/>
+            </settings>
+        </select>
+    </formElements>
+</field>
+
+        <field name="department" formElement="input" sortOrder="70">
+            <settings>
+                <label translate="true">Department</label>
+                <dataType>text</dataType>
+                <dataScope>department</dataScope>
+            </settings>
+        </field>
+
+        <field name="skills" formElement="input" sortOrder="80">
+            <settings>
+                <label translate="true">Skills</label>
+                <dataType>text</dataType>
+                <dataScope>skills</dataScope>
+            </settings>
+        </field>
+
+    </fieldset>
+
+</form>

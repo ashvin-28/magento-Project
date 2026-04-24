@@ -1,0 +1,12 @@
+<?php
+$product = $block->getProduct();
+
+$extAttributes = $product->getExtensionAttributes();
+echo "<pre>";
+print_r($extAttributes);
+die;
+if ($extAttributes && $extAttributes->getCustomProductData()): ?>
+    <div class="custom-data">
+        <?= $block->escapeHtml($extAttributes->getCustomProductData()) ?>
+    </div>
+<?php endif; ?>

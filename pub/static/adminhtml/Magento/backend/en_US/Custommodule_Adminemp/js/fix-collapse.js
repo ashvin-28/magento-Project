@@ -1,0 +1,1 @@
+/var/www/html/magento2/app/code/Custommodule/Adminemp/view/adminhtml/web/js/fix-collapse.js

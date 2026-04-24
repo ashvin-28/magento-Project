@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <!-- <css src="Customtheme_mytheme::css/style.css"/> -->
+    </head>
+    <body>
+        <!-- language logo ke left -->
+        <!-- <move element="store_language" destination="catalog.topnav" before="top.search"/>    -->
+        <!-- add language in header (left of logo) -->
+        <referenceContainer name="header.container">
+            <block class="Magento\Store\Block\Switcher"
+           name="store_language"
+           template="Magento_Theme::switch/languages.phtml"
+           after="-"/>
+        </referenceContainer>
+        <!-- icons menu ke right -->
+        <move element="top.search" destination="catalog.topnav" after="-"/>
+        <move element="authorization-link-login" destination="catalog.topnav" after="-"/>
+        <move element="wish-list-link" destination="catalog.topnav" after="top.search"/>
+        <move element="minicart" destination="catalog.topnav" after="wish-list-link"/>
+        <!-- remove currency only -->
+        <referenceBlock name="currency" remove="true"/>
+        <referenceContainer name="header.panel.wrapper" remove="true"/>
+        <!-- footer -->
+        <referenceContainer name="footer">
+            <!-- remove default clutter -->
+            <referenceBlock name="store_switcher" remove="true"/>
+            <referenceBlock name="footer_links" remove="true"/>
+            <referenceBlock name="form.subscribe" remove="true"/>
+            <!-- <referenceBlock name="copyright" remove="true"/> -->
+            <!-- custom footer -->
+            <block class="Magento\Framework\View\Element\Template"
+           name="custom.footer"
+           template="Magento_Theme::html/custom-footer.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

@@ -1,0 +1,32 @@
+<?php
+// $block->hello();
+
+$product = $block->getProduct();
+// echo "<pre>";
+// print_r($product);
+// die;
+$labels = $block->getLabelData($product);
+// echo "<pre>";
+// print_r($labels);
+// die;
+if (!empty($labels)):
+
+?>
+    <div class="product-labels-wrapper">
+        <?php foreach ($labels as $label):
+            // echo $label["name"] . "<br>";
+            // echo $label["color"] . "<br>";
+            // echo $label["position"];
+            // die;
+        ?>
+            <?php
+            $pos = $label['position'] ?? 'top-left';
+            $style = "background-color: " . ($label['color'] ?? '#d11b1b') . ";";
+            ?>
+            <span class="custom-label <?= $block->escapeHtmlAttr($pos) ?>"
+                style="<?= $block->escapeHtmlAttr($style) ?>">
+                <?= $block->escapeHtml($label['name'] ?? '') ?>
+            </span>
+        <?php endforeach; ?>
+    </div>
+<?php endif; ?>

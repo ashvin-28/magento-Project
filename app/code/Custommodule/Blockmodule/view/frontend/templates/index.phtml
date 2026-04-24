@@ -1,0 +1,13 @@
+<h2>Custom Module Page</h2>
+
+<?php
+echo $this->getLayout()
+    ->createBlock(\Magento\Cms\Block\Block::class)
+    ->setBlockId('my_static_block')
+    ->toHtml();
+
+echo $this->getLayout()
+    ->createBlock(\Magento\Cms\Block\Block::class)
+    ->setBlockId('parent_block')
+    ->toHtml();
+?>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:Menu/etc/menu.xsd">
+     <menu>
+          <add id="Custommodule_LabelGrid::main"
+             title="Label"
+             module="Custommodule_LabelGrid"
+             sortOrder="50"
+             resource="Custommodule_LabelGrid::main"/>
+          <add id="Custommodule_LabelGrid::Label"
+             title="Grid"
+             module="Custommodule_LabelGrid"
+             parent="Custommodule_LabelGrid::main"
+             action="label/index/index"
+             sortOrder="10"
+             resource="Custommodule_LabelGrid::label"/>
+        
+     </menu>
+</config>

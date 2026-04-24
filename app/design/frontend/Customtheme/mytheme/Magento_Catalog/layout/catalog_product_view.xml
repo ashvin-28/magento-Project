@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<page layout="2columns-left"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- <referenceBlock name="product.price.final" remove="true" /> -->
+        <!-- <referenceBlock name="product.price.final">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">Magento_Catalog::product/view/custom_price.phtml</argument>
+            </action>
+            <arguments>
+                <argument name="price_render" xsi:type="string">product.price.render.default</argument>
+                <argument name="price_type_code" xsi:type="string">final_price</argument>
+                <argument name="zone" xsi:type="string">item_view</argument>
+            </arguments>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="product.price.final"
+         template="Magento_Catalog::product/view/custom_price.phtml"
+        >
+            <arguments>
+                <argument name="price_render" xsi:type="string">product.price.render.default</argument>
+                <argument name="price_type_code" xsi:type="string">final_price</argument>
+                <argument name="zone" xsi:type="string">item_view</argument>
+            </arguments>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="product.price.render.default">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">
+            Magento_Catalog::product/view/custom_price.phtml
+        </argument>
+            </action>
+        </referenceBlock> -->
+        <!-- <referenceBlock name="product.price.final">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">Magento_Catalog::product/price/final_price.phtml</argument>
+            </action>
+        </referenceBlock> -->
+    </body>
+</page>

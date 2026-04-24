@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="adminemp_employee" resource="default" comment="Admin Employee Table">
+        <!-- Primary ID -->
+        <column xsi:type="int" name="entity_id" identity="true" unsigned="true" nullable="false" comment="Entity ID"/>
+        <!-- Name -->
+        <column xsi:type="varchar" name="name" length="255" nullable="false" comment="Employee Name"/>
+        <!-- Address / Description -->
+        <!-- <column xsi:type="varchar" name="description" length="1024" nullable="true" comment="Address"/> -->
+        <column xsi:type="varchar" name="overview" length="1024" nullable="true" comment="Overview"/>
+        <!-- Image Path -->
+        <column xsi:type="varchar" name="image" length="255" nullable="true" comment="Profile Image"/>
+        <!-- Married Status -->
+        <column xsi:type="smallint" name="marriedstatus" nullable="false" default="0" comment="Married Status"/>
+        <!-- Date of Birth -->
+        <column xsi:type="date" name="dob" nullable="true" comment="Date of Birth"/>
+        <!-- Gender -->
+        <column xsi:type="varchar" name="gender" length="20" nullable="false" default="male" comment="Gender"/>
+        <!-- Department -->
+        <column xsi:type="varchar" name="department" length="100" nullable="true" comment="Department"/>
+        <!-- Skills -->
+        <column xsi:type="varchar" name="skills" length="255" nullable="true" comment="Skills"/>
+        <!-- Primary Key -->
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="entity_id"/>
+        </constraint>
+        <index referenceId="FULLTEXT_EMPLOYEE_SEARCH" indexType="fulltext">
+            <column name="name"/>
+            <!-- <column name="description"/> -->
+            <column name="overview"/>
+            <column name="department"/>
+            <column name="skills"/>
+        </index>
+    </table>
+</schema>

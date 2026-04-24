@@ -1,0 +1,64 @@
+<?php 
+ // echo 123;die;
+$products = $block->getSliderProducts(); 
+?>
+
+<div class="custom-slider">
+    <?php foreach ($products as $product): ?>
+        <div class="item">
+            <a href="<?= $product->getProductUrl(); ?>">
+                <!-- <img src="<?= $block->getUrl('media/catalog/product') . $product->getImage(); ?>" /> -->
+
+                <!-- <img src="<?= $block->getBaseUrl(\Magento\Framework\UrlInterface::URL_TYPE_MEDIA) . 'catalog/product' . $product->getImage(); ?>" /> -->
+
+                  <?php
+                    $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+                    $imageHelper = $objectManager->get(\Magento\Catalog\Helper\Image::class);
+
+                    $imageUrl = $imageHelper->init($product, 'product_base_image')->getUrl();
+                    ?>
+
+                    <img src="<?= $imageUrl ?>" />
+                <?php
+                    // echo $block->getUrl('media/catalog/product') . $product->getImage();die;
+                  // echo $block->getBaseUrl(\Magento\Framework\UrlInterface::URL_TYPE_MEDIA);die;
+                ?>
+                
+            </a>
+            <h3><?= $product->getName(); ?></h3>
+            <div class="btn-group">
+                <form action="<?= $block->getUrl('checkout/cart/add'); ?>" method="post">
+                    <input type="hidden" name="product" value="<?= $product->getId(); ?>" />
+                    <input type="hidden" name="form_key" value="<?= $block->getFormKey(); ?>" />
+                    <button type="submit" class="btn cart-btn">  <?= __('Add to Cart') ?></button>
+                </form>
+
+                  <!--   <a href="<?= $block->getUrl('checkout/cart/add', ['product' => $product->getId()]); ?>">
+                        Buy Now
+                    </a> -->
+                <form action="<?= $block->getUrl('checkout/cart/add'); ?>" method="post">
+                    <input type="hidden" name="product" value="<?= $product->getId(); ?>" />
+                    <input type="hidden" name="form_key" value="<?= $block->getFormKey(); ?>" />
+                    <input type="hidden" name="return_url" value="<?= $block->getUrl('checkout'); ?>" />
+                    
+                    <button class="btn cart-btn" type="submit"><?= __('Buy Now') ?></button>
+                </form>
+            </div>       
+        </div>
+    <?php endforeach; ?>
+</div>
+<script>
+require(['jquery', 'slick'], function ($) {
+    $(document).ready(function () {
+        $('.custom-slider').slick({
+            slidesToShow: 2,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 1000,
+            arrows: true,
+            dots: true,
+            infinite: true,
+        });
+    });
+});
+</script>

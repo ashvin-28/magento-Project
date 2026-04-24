@@ -1,0 +1,127 @@
+<form method="post" action="<?= $block->getUrl('mymodule/index/massdelete') ?>">
+
+<button type="submit">Delete Selected</button>
+
+<a href="<?= $block->getUrl('mymodule/index/index') ?>">Add Employee</a>
+
+<table border="1">
+
+<tr>
+<th><input type="checkbox" onclick="toggle(this)"></th>
+<th>ID</th>
+<th>First Name</th>
+<th>Last Name</th>
+<th>Gender</th>
+<th>Hobbies</th>
+<th>Image</th>
+<th>Action</th>
+</tr>
+
+<?php foreach ($block->getEmployees() as $emp): ?>
+
+<tr>
+
+<td>
+<input type="checkbox" name="ids[]" value="<?= $emp->getemp_id() ?>">
+</td>
+
+<td><?= $emp->getemp_id() ?></td>
+
+<td contenteditable="true"
+class="editable"
+data-id="<?= $emp->getemp_id() ?>"
+data-field="emp_fname">
+<?= $emp->getemp_fname() ?>
+</td>
+
+<td contenteditable="true"
+class="editable"
+data-id="<?= $emp->getemp_id() ?>"
+data-field="emp_lname">
+<?= $emp->getemp_lname() ?>
+</td>
+
+<td contenteditable="true"
+class="editable"
+data-id="<?= $emp->getemp_id() ?>"
+data-field="gender">
+<?= $emp->getgender() ?>
+</td>
+
+<td contenteditable="true"
+class="editable"
+data-id="<?= $emp->getemp_id() ?>"
+data-field="hobbies">
+<?= $emp->gethobbies() ?>
+</td>
+
+<td>
+<?php
+$mediaUrl = $block->getBaseUrl().'media/images/';
+$image = $emp->getimage_field_name();
+?>
+<img src="<?= $mediaUrl.$image ?>" width="60">
+</td>
+
+<td>
+
+<button type="button" class="saveBtn"
+data-id="<?= $emp->getemp_id() ?>">
+Save
+</button>
+
+<a href="<?= $block->getUrl('mymodule/index/edit',['id'=>$emp->getemp_id()]) ?>">Edit</a>
+
+<a href="<?= $block->getUrl('mymodule/index/delete',['id'=>$emp->getemp_id()]) ?>">Delete</a>
+
+</td>
+
+</tr>
+
+<?php endforeach; ?>
+
+</table>
+
+</form>
+<script>
+
+function toggle(source) {
+  checkboxes = document.getElementsByName('ids[]');
+  for(var i=0;i<checkboxes.length;i++){
+    checkboxes[i].checked = source.checked;
+  }
+}
+
+require(['jquery'], function($){
+
+$('.saveBtn').click(function(){
+
+var row = $(this).closest('tr');
+
+var id = $(this).data('id');
+
+var fname = row.find('[data-field="emp_fname"]').text();
+var lname = row.find('[data-field="emp_lname"]').text();
+var gender = row.find('[data-field="gender"]').text();
+var hobbies = row.find('[data-field="hobbies"]').text();
+
+$.ajax({
+    url: "<?= $block->getUrl('mymodule/index/inlineedit') ?>",
+    type: "POST",
+    data:{
+        id:id,
+        fname:fname,
+        lname:lname,
+        gender:gender,
+        hobbies:hobbies
+    },
+    success:function(response){
+        alert("Record Updated Successfully");
+    }
+});
+
+});
+
+});
+
+</script>
